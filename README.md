@@ -43,7 +43,7 @@ biosync/
 ### Cloud & AI Deployment
 ```bash
 # Clone the repository
-git clone https://github.com
+git clone https://github.com/suraim001/Project_BioSync.git
 cd BioSync
 
 # Spin up the backend infrastructure and AI Agent
